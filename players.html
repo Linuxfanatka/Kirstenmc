@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirsten — жители сервера</title>
+  <meta name="description" content="Страница жителей сервера Kirsten: глава сервера, жители городов и их роли в мире." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="players">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="backdrop-noise" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="index.html">Kirsten</a>
+      <nav class="nav">
+        <a href="index.html#about">О сервере</a>
+        <a href="index.html#citadel">Характер</a>
+        <a href="players.html#leader">Глава</a>
+        <a href="players.html#residents">Жители</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero">
+      <div class="container subhero__inner reveal" data-reveal>
+        <p class="eyebrow">Жители Kirsten</p>
+        <h1>Люди, которые строят город и пишут историю сервера</h1>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="leader">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal>
+          <h2>Мэр Kirsten</h2>
+        </div>
+        <div id="leaderCard" class="leader-shell reveal" data-reveal>
+          <div class="loader-card">Загрузка данных главы сервера…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="residents">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal>
+          <h2>Жители</h2>
+        </div>
+        <div id="residentsGrid" class="residents-grid reveal" data-reveal>
+          <div class="loader-card">Загрузка списка жителей…</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Kirsten. Все права защищены.</p>
+      <a href="index.html">Вернуться на главную</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

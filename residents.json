@@ -1,0 +1,139 @@
+{
+  "server": "Kirsten",
+  "updated_at": "2026-03-17T11:10:41.966145+00:00",
+  "leader": {
+    "nickname": "hach",
+    "description": "Саня",
+    "licensed": false,
+    "uuid": null,
+    "avatar": null
+  },
+  "residents": [
+    {
+      "nickname": "MrAmadev",
+      "description": "Редстоунер, почтальон",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "MatS7",
+      "description": "Учитель зельеварения",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "kodus6645",
+      "description": "фармер",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "InfyzoriaTyfelka",
+      "description": "Директор тюрьмы и торговец",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "kloltot",
+      "description": "Строитель/разнорабочий (не шахтер)",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "1x1",
+      "description": "Строитель , разнорабочий",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Enkai_7K",
+      "description": "Судья, глава полиции",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Brabuss4567",
+      "description": "Владелец сети магазинов , Агент Ккро , Миллиардер , Плей бой , Филантроп",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Defjgoose390",
+      "description": "Совладелец сети магазинов\"Маленький берег\", строитель, разнорабочий",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Rudolfick",
+      "description": "Лисадмин",
+      "licensed": true,
+      "uuid": "eb68e9f585864ee0b441b349eeac59c7",
+      "avatar": "/icons/eb68e9f585864ee0b441b349eeac59c7.png"
+    },
+    {
+      "nickname": "PrMoriarti",
+      "description": "Тарелочник",
+      "licensed": true,
+      "uuid": "0354f312e2db4bbe9f84409ec56bfa10",
+      "avatar": "/icons/0354f312e2db4bbe9f84409ec56bfa10.png"
+    },
+    {
+      "nickname": "a1316",
+      "description": "Герман",
+      "licensed": true,
+      "uuid": "d02154c3dc014d53b45e8a314b507f3f",
+      "avatar": "/icons/d02154c3dc014d53b45e8a314b507f3f.png"
+    },
+    {
+      "nickname": "Bratish_Sosovod",
+      "description": "Владелец пивнушки,пивоварни и просто я чиловый",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "LiqUiDAT0R_464",
+      "description": "Засранец, но смешной сука))))) + МГЕ брат",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Artemsteel",
+      "description": "Капитан Элитного Братства",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Rwa_wair",
+      "description": "Девушка владельца сервера, просто любительница позависать на сервере временами",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Sviazchik",
+      "description": "Мультитул, вечно без тотема",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    },
+    {
+      "nickname": "Slenderman",
+      "description": "любитель высоких пингов при заходе, а так же побывать в каждой жопе мира выводя из себя друзей из за этого (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡",
+      "licensed": false,
+      "uuid": null,
+      "avatar": null
+    }
+  ]
+

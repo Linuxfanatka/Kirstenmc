@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirsten</title>
+  <meta name="description" content="Kirsten — около-ванильный Minecraft сервер в эстетике средневековья, где игроки живут в большом городе, строят себе дома, замки, уютную атмосферу и общую историю мира вместе." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png" type="image/x-icon">
+</head>
+<body data-page="home">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="backdrop-noise" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="index.html">Kirsten</a>
+      <nav class="nav">
+        <a href="#about">О сервере</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#citadel">Характер</a>
+        <a href="players.html">Игроки</a>
+        <a href="#join">Ссылки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__veil hero__veil--left" aria-hidden="true"></div>
+      <div class="hero__veil hero__veil--right" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal" data-reveal>
+          <p class="eyebrow">Private survival • последняя версия Minecraft</p>
+          <h1 class="hero__title">Kirsten <span>приятный сервер</span></h1>
+          <p class="hero__text">
+            Kirsten — приватный, около-ванильный Minecraft сервер, где выживание ощущается по-настоящему уютным. Здесь игроки не прячутся по разным уголкам карты,
+            а становятся частью общего города: вместе строят дома, мастерские, площади и целые районы, наполняя мир характером, теплом и собственной историей.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--gold" href="#about">Открыть описание</a>
+            <a class="button button--ghost" href="players.html">Список жителей</a>
+          </div>
+
+          <div class="hero__metrics">
+            <div class="metric">
+              <strong data-counter="1">0</strong>
+              <span>мир</span>
+            </div>
+            <div class="metric">
+              <strong data-counter="100">0</strong>
+              <span>атмосферы, уюта и стиля</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal>
+          <div class="castle-stage floating">
+            <div class="castle-stage__glow"></div>
+            <div class="castle-stage__skyline"></div>
+            <div class="castle-stage__mist castle-stage__mist--one"></div>
+            <div class="castle-stage__mist castle-stage__mist--two"></div>
+            <img class="castle-illustration" src="imga.png" alt="Изображение в рамке" />
+            <div class="castle-stage__label">Kirsten — живой город, тёплая атмосфера и настоящее удовольствие от совместной игры</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="about">
+      <div class="container narrow">
+        <div class="section-heading reveal" data-reveal>
+          <p class="eyebrow">Описание сервера</p>
+          <h2>Kirsten — приватное выживание, где городской уют, средневековая эстетика и совместная игра складываются в один живой мир</h2>
+        </div>
+        <div class="story-card reveal" data-reveal>
+          <div class="story-card__line"></div>
+          <p><strong>Kirsten</strong> — приватный Minecraft сервер с около-ванильным выживанием на последней версии игры. Его сердце — большой живой город и люди, которые делают его особенным: жилые кварталы, мосты, мастерские, ратуша, склады, фермы, пристани и уютные дома постепенно складываются в единое, по-настоящему тёплое пространство.</p>
+          <p>Мир выдержан в эстетике <strong>высокого средневековья</strong>: каменные фасады, арки, башни, мостовые, тёплый свет факелов и выразительные силуэты построек создают атмосферу, в которой хочется не просто выживать, а жить, строить и возвращаться снова.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="advantages">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal>
+          <p class="eyebrow">Почему игроки выбирают Kirsten</p>
+          <h2>Четыре преимущества Kirsten</h2>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card reveal tilt-card" data-reveal>
+            <span class="feature-card__index">I</span>
+            <h3>Большой город вместо одиночных баз</h3>
+            <p>На Kirsten игроки живут рядом, знают соседей, развивают общие районы и строят город как единый организм. Здесь каждая постройка ощущается частью большого замысла, а не случайной одиночной базой посреди мира.</p>
+          </article>
+          <article class="feature-card reveal tilt-card" data-reveal>
+            <span class="feature-card__index">II</span>
+            <h3>Честное около-ванильное выживание</h3>
+            <p>Сервер сохраняет знакомый дух Minecraft: добыча ресурсов, развитие, строительство и путешествия ощущаются естественно и увлекательно, без перегруза лишними механиками и без потери самой магии выживания.</p>
+          </article>
+          <article class="feature-card reveal tilt-card" data-reveal>
+            <span class="feature-card__index">III</span>
+            <h3>Высокое средневековье как стиль</h3>
+            <p>Средневековый стиль здесь не для галочки: дома, улицы, башни, стены и общественные здания складываются в цельный и узнаваемый образ сервера, который сразу вызывает ощущение особого места.</p>
+          </article>
+          <article class="feature-card reveal tilt-card" data-reveal>
+            <span class="feature-card__index">IV</span>
+            <h3>История мира создаётся людьми</h3>
+            <p>Каждый житель оставляет след в общей истории: кто-то строит квартал, кто-то украшает улицы, кто-то запускает новый проект или помогает развивать город. Именно из таких вкладов и рождается настоящая летопись сервера.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="citadel">
+      <div class="container citadel-layout">
+        <div class="section-heading reveal" data-reveal>
+          <p class="eyebrow">Характер сервера</p>
+          <h2>Kirsten — сервер, в который приходят за атмосферой, людьми и ощущением настоящего дома</h2>
+        </div>
+
+        <div class="citadel-panel reveal" data-reveal>
+          <div class="citadel-panel__crest">K</div>
+          <div>
+            <h3>О сервере</h3>
+            <p>Kirsten — это не просто карта для выживания, а цельное пространство со своим настроением, ритмом и лицом. Здесь важны не только красивые постройки, но и люди, благодаря которым город растёт, меняется и становится по-настоящему живым.</p>
+            <p>Сервер держится на вовлечённости сообщества: жители предлагают идеи, участвуют в развитии города, поддерживают общие проекты и вместе формируют ту самую атмосферу, за которую хочется остаться надолго.</p>
+          </div>
+        </div>
+
+        <div class="detail-grid">
+          <article class="detail-card reveal" data-reveal>
+            <h3>Атмосфера</h3>
+            <p>У Kirsten мягкий, душевный характер: сюда приятно зайти вечером, пройтись по знакомым улицам, заняться строительством, встретить соседей и почувствовать, что мир вокруг действительно кем-то любим и бережно развивается.</p>
+          </article>
+          <article class="detail-card reveal" data-reveal>
+            <h3>Сообщество</h3>
+            <p>Главная ценность сервера — его жители. Именно общение, взаимопомощь, совместные стройки, внутренние события и тёплая вовлечённость превращают Kirsten из просто красивого мира в место, куда хочется возвращаться снова и снова.</p>
+          </article>
+          <article class="detail-card reveal" data-reveal>
+            <h3>Общий путь</h3>
+            <p>Kirsten объединяет тех, кому важны не спешка и хаос, а вдумчивая игра, эстетика и чувство общего дела. Это сервер про красивую совместную жизнь в Minecraft, где каждый новый дом, мост или проект делает мир ещё теплее и интереснее.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="join">
+      <div class="container narrow">
+        <div class="section-heading reveal" data-reveal>
+          <p class="eyebrow">Контакты</p>
+          <h2>Следите за жизнью Kirsten и станьте частью этого мира</h2>
+        </div>
+        <div class="socials reveal" data-reveal>
+          <a class="social social--tiktok" href="https://www.tiktok.com/@kirsten_minecraft0?_r=1&_t=ZP-94rnSrZIhvb" target="_blank" rel="noreferrer noopener">
+            <span class="social__shine"></span>
+            <strong>TikTok</strong>
+            <small>клипы, настроение сервера и красивые моменты из жизни города</small>
+          </a>
+          <a class="social social--youtube" href="https://youtube.com/@kirsten_minecraft?si=N7Uj32seMaR5zlG3" target="_blank" rel="noreferrer noopener">
+            <span class="social__shine"></span>
+            <strong>YouTube</strong>
+            <small>ролики, хроника строительства, события, мемы, нарезки, шортсы, обращения</small>
+          </a>
+          <a class="social social--form" href="https://forms.yandex.ru/cloud/69ba0d32068ff04d3a044135" target="_blank" rel="noreferrer noopener">
+            <span class="social__shine"></span>
+            <strong>Хочу на сервер</strong>
+            <small>Чтобы попасть на сервер, ты должен заполнить форму, клик на меня</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Kirsten. Все права защищены.</p>
+      <a href="players.html">Страница жителей</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
